@@ -169,8 +169,6 @@ use.action(
 All QIIME 2 visualizers (i.e., commands that take a `--o-visualization` parameter) will generate a Visualization (i.e., a`.qzv` file).
 As discussed above, Visualizations can be viewed by loading them with [rachis-view](https://view.rachis.org) or using one of the alternative mechanisms discussed [here](https://use.rachis.org/en/latest/how-to-guides/view-visualizations/).
 When you see instructions to *view a visualization*, you should use one of the approaches on the `.qzv` file that we're referring to.
-Navigate to rachis-view, and drag and drop the visualization that was created to view it.
-(You can learn more about viewing Visualizations, including alternatives to rachis-view if you can't use that for any reason, .)
 :::
 
 ## Sequence quality control and feature table construction
