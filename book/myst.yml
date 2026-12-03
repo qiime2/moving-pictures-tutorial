@@ -10,7 +10,7 @@ project:
   # github:
   references:
     rachis-glossary-target: https://news.rachis.org/en/latest/
-    rachis-library-target: https://library.qiime2.org
+    rachis-library-target: https://library.rachis.org
 
   plugins:
     - type: executable
