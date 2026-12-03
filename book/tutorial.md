@@ -7,12 +7,12 @@ This version of the *Moving Pictures* tutorial still works, but our latest conte
 :::
 
 :::{note}
-This guide assumes you have installed the [QIIME 2 amplicon distribution](https://library.rachis.org/quickstart/qiime2), and have activated its conda environment.
+This guide assumes you have installed [QIIME 2](https://library.rachis.org/quickstart/qiime2), and have activated its conda environment.
 :::
 
 ## Background
 
-In this tutorial you'll use the amplicon distribution of [QIIME 2](https://qiime2.org) to perform an analysis of human microbiome samples from two individuals at four body sites and five timepoints, the first of which immediately followed antibiotic usage.
+In this tutorial you'll use [QIIME 2](https://qiime2.org) to perform an analysis of human microbiome samples from two individuals at four body sites and five timepoints, the first of which immediately followed antibiotic usage.
 The samples used here were originally published in [Caporaso et al. (2011)](https://doi.org/10.1186/gb-2011-12-5-r50).
 The data used here is a small subset of that generated for the paper, specifically selected so that this tutorial can be run quickly on a personal computer.
 
