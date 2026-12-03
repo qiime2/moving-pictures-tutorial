@@ -7,9 +7,9 @@ If you're looking to get started with QIIME 2, or for general information about 
 
 Are you looking for:
 - the QIIME 2 homepage? That's [https://qiime2.org](https://qiime2.org).
-- learning resources for microbiome marker gene (i.e., amplicon) analysis? See the [QIIME 2 *amplicon distribution* documentation](https://amplicon-docs.readthedocs.io).
-- learning resources for microbiome metagenome analysis? See the [MOSHPIT documentation](https://moshpit.readthedocs.io).
-- installation instructions, plugins, books, videos, workshops, or resources? See the [QIIME 2 Library](https://library.qiime2.org).
+- learning resources for microbiome marker gene (i.e., amplicon) analysis? See the [QIIME 2 *amplicon distribution* documentation](https://docs.qiime2.org).
+- learning resources for microbiome metagenome analysis? See the [MOSHPIT documentation](https://moshpit.qiime2.org).
+- installation instructions, plugins, books, videos, workshops, or resources? See the [rachis-library](https://library.rachis.org).
 - general help? See the [QIIME 2 Forum](https://forum.qiime2.org).
 
 Otherwise, if you're specifically looking for *The Moving Pictures Tutorial*, you're in the right place.
@@ -19,7 +19,7 @@ Otherwise, if you're specifically looking for *The Moving Pictures Tutorial*, yo
 ## Authorship
 
 *The Moving Pictures Tutorial* has been used as a learning resource for microbiome data science since around 2012, and as such many people have contributed over the years.
-The tutorial and data supporting it have been maintained by the [Caporaso Lab](https://cap-lab.bio) at [Northern Arizona University](https://nau.edu).
+The tutorial and data supporting it have been maintained by the [Caporaso Lab](https://www.caplab.dev) at [Northern Arizona University](https://nau.edu).
 
 ## License
 

@@ -2,12 +2,12 @@
 # Tutorial
 
 :::{warning} The *Moving Pictures* tutorial has been succeeded by the gut-to-soil tutorial.
-We now recommend starting to learn QIIME 2 from the [gut-to-soil tutorial](https://amplicon-docs.qiime2.org/en/stable/tutorials/gut-to-soil/), instead of the *Moving Pictures* tutorial.
+We now recommend starting to learn QIIME 2 from the [gut-to-soil tutorial](https://docs.qiime2.org/en/stable/tutorials/gut-to-soil/), instead of the *Moving Pictures* tutorial.
 This version of the *Moving Pictures* tutorial still works, but our latest content, exercises, and guidance will be found in the gut-to-soil tutorial.
 :::
 
 :::{note}
-This guide assumes you have installed the [QIIME 2 amplicon distribution](https://library.qiime2.org/quickstart/amplicon), and have activated its conda environment.
+This guide assumes you have installed the [QIIME 2 amplicon distribution](https://library.rachis.org/quickstart/qiime2), and have activated its conda environment.
 :::
 
 ## Background
@@ -32,7 +32,7 @@ The following command will download the sample metadata as tab-separated text an
 This `sample-metadata.tsv` file is used throughout the rest of the tutorial.
 
 :::{tip}
-To learn more about metadata in QIIME 2, including how it should be formatted, refer to [*Using QIIME 2*'s Metadata file format](https://use.qiime2.org/en/latest/references/metadata.html).
+To learn more about metadata in QIIME 2, including how it should be formatted, refer to [*Using `rachis`*'s Metadata file format](https://use.rachis.org/en/latest/references/metadata/).
 :::
 
 :::{describe-usage}
@@ -58,9 +58,9 @@ sample_metadata_viz, = use.action(
 :::
 
 This will generate a QIIME 2 Visualization.
-Visualizations can be viewed by loading them with [QIIME 2 View](https://view.qiime2.org).
-Navigate to QIIME 2 View, and drag and drop the visualization that was created to view it.
-(You can learn more about viewing Visualizations, including alternatives to QIIME 2 View if you can't use that for any reason, [here](https://use.qiime2.org/en/latest/how-to-guides/view-visualizations.html).)
+Visualizations can be viewed by loading them with [rachis-view](https://view.rachis.org).
+Navigate to rachis-view, and drag and drop the visualization that was created to view it.
+(You can learn more about viewing Visualizations, including alternatives to rachis-view if you can't use that for any reason, [here](https://use.rachis.org/en/latest/how-to-guides/view-visualizations/).)
 
 :::{warning} Warning: Do not include confidential information in your metadata.
 QIIME 2 goes to great lengths to ensure that your bioinformatics workflow will be reproducible.
@@ -115,7 +115,7 @@ So, the first thing we need to do is import these sequence data files into a QII
 
 The semantic type of this QIIME 2 artifact is `EMPSingleEndSequences`.
 `EMPSingleEndSequences` QIIME 2 artifacts contain sequences that are multiplexed, meaning that the sequences have not yet been assigned to samples (where the `barcodes.fastq.gz` contains the barcode read associated with each sequence in `sequences.fastq.gz`.)
-To learn about how to import sequence data in other formats, see *[How to import data for use with QIIME 2](https://amplicon-docs.readthedocs.io/en/latest/how-to-guides/how-to-import.html)*.
+To learn about how to import sequence data in other formats, see *[How to import data for use with QIIME 2](https://docs.qiime2.org/en/latest/how-to-guides/how-to-import/)*.
 
 :::{describe-usage}
 emp_single_end_sequences = use.import_from_format(
@@ -167,10 +167,10 @@ use.action(
 
 :::{note}
 All QIIME 2 visualizers (i.e., commands that take a `--o-visualization` parameter) will generate a Visualization (i.e., a`.qzv` file).
-As discussed above, Visualizations can be viewed by loading them with [QIIME 2 View](https://view.qiime2.org) or using one of the alternative mechanisms discussed [here](https://use.qiime2.org/en/latest/how-to-guides/view-visualizations.html).
+As discussed above, Visualizations can be viewed by loading them with [rachis-view](https://view.rachis.org) or using one of the alternative mechanisms discussed [here](https://use.rachis.org/en/latest/how-to-guides/view-visualizations/).
 When you see instructions to *view a visualization*, you should use one of the approaches on the `.qzv` file that we're referring to.
-Navigate to QIIME 2 View, and drag and drop the visualization that was created to view it.
-(You can learn more about viewing Visualizations, including alternatives to QIIME 2 View if you can't use that for any reason, .)
+Navigate to rachis-view, and drag and drop the visualization that was created to view it.
+(You can learn more about viewing Visualizations, including alternatives to rachis-view if you can't use that for any reason, .)
 :::
 
 ## Sequence quality control and feature table construction
@@ -629,10 +629,10 @@ The reason we use it here is because the reference data is relatively small, so 
 To remind readers that they shouldn't use this classifier in practice, we're going to refer to the one we build here as our *suboptimal 16S rRNA classifier*.
 
 When you're ready to work on your own data, one of the choices you'll need to make is what classifier to use for your data.
-You can discover pre-trained classifiers on the QIIME 2 Library [*Resources* page](https://library.qiime2.org/data-resources).
+You can discover pre-trained classifiers on the rachis-library [*Resources* page](https://library.rachis.org/data-resources).
 If you don't find a classifier that will work for you there, you may be able to [find one on the Forum](https://forum.qiime2.org/tag/taxonomy), or you can learn how to train your own [by referencing the RESCRIPt documentation](https://github.com/bokulich-lab/RESCRIPt).
 
-We recommend the use of environment-weighted classifiers, as described in [Kaehler et al., (2019)](https://doi.org/10.1038/s41467-019-12669-6), and you can discover these from the [*Resources* page](https://library.qiime2.org/data-resources).
+We recommend the use of environment-weighted classifiers, as described in [Kaehler et al., (2019)](https://doi.org/10.1038/s41467-019-12669-6), and you can discover these from the [*Resources* page](https://library.rachis.org/data-resources).
 :::
 
 #### Training our (suboptimal) 16S rRNA taxonomy classifier
