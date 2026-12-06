@@ -30,3 +30,6 @@ Build the book, formatting and running commands:
 ```
 make html
 ```
+
+`make html` also runs `add_plausible.py` on the build output, before the data are copied in: it adds the snippet for the Plausible site `moving-pictures-tutorial.readthedocs.io` at https://stats.rachis.org to every page, because the book theme's `analytics_plausible` option can't add the inline `plausible.init()` call that the tracker needs.
+The tracker ignores visits from `localhost`, so local builds record nothing; remove the script and its line in the `Makefile` once the theme can add the snippet itself.
