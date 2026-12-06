@@ -10,6 +10,7 @@ _copy-data:
 
 _build-html:
 	cd book && Q2DOC_BASE_COMMAND='qiime' jupyter book build --html
+	python add_plausible.py book/_build/html
 
 _build-fast-preview:
 	cd book && Q2DOC_FASTMODE= jupyter book build --html
